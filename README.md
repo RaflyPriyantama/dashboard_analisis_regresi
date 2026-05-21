@@ -10,8 +10,7 @@ Dashboard regresi linear sederhana dan berganda berbasis R Shiny dengan fitur up
 ✅ Regresi linear berganda  
 ✅ Pemilihan variabel X dan Y secara interaktif  
 ✅ Visualisasi Observed vs Fitted  
-✅ Bootstrap resampling  
-✅ Dashboard modern minimalis  
+✅ Bootstrap resampling    
 ✅ Pemilihan warna visualisasi plot  
 
 ---
